@@ -7,6 +7,15 @@ export const ROLES = {
   STAFF: 'STAFF',
 };
 
+// The backend spec doesn't document how role IDs map to role names.
+// Assumed 1/2/3 in this order — verify against the actual `roles` table
+// and adjust if your seed data differs.
+export const ROLE_ID_MAP = {
+  [ROLES.ADMIN]: 1,
+  [ROLES.MANAGER]: 2,
+  [ROLES.STAFF]: 3,
+};
+
 export const PURCHASE_STATUS = {
   PENDING: 'PENDING',
   RECEIVED: 'RECEIVED',
